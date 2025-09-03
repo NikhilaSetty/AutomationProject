@@ -1,0 +1,165 @@
+2025-09-03 08:27:54 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Personal\Downloads\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 08:28:09 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 08:28:10 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 08:28:10 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 08:28:10 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 08:28:12 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 08:28:12 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 08:28:12 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 08:28:23 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 08:28:45 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 08:28:46 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 08:28:54 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 08:37:23 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Personal\Downloads\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 08:37:34 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 08:37:34 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 08:37:35 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 08:37:35 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 08:37:36 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 08:37:37 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 08:37:37 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 08:37:44 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 08:37:46 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 08:37:56 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 08:37:57 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 08:38:01 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 08:41:52 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Personal\Downloads\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 08:42:00 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 08:42:01 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 08:42:01 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 08:42:01 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 08:42:03 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 08:42:03 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 08:42:03 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 08:42:12 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 08:42:14 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 08:42:21 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 08:42:22 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 08:42:30 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 08:42:34 INFO  TC_005_AddToCartPageTest:41 -  Finished TC_004_SearchProductTest 
+2025-09-03 08:45:26 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Personal\Downloads\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 08:45:33 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 08:45:34 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 08:45:35 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 08:45:35 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 08:45:36 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 08:45:36 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 08:45:36 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 08:45:40 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 08:45:42 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 08:46:01 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 08:46:09 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 08:46:13 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 08:53:42 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Personal\Downloads\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 08:53:48 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 08:53:48 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 08:53:49 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 08:53:49 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 08:53:51 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 08:53:51 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 08:53:51 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 08:53:59 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 08:54:02 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 08:54:09 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 08:54:09 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 08:54:13 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 08:56:03 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Personal\Downloads\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 08:56:08 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 08:56:08 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 08:56:09 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 08:56:09 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 08:56:11 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 08:56:11 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 08:56:11 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 08:56:18 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 08:56:22 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 08:56:32 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 08:56:34 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 08:56:38 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 09:16:39 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Personal\Downloads\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 09:16:47 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 09:16:48 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 09:16:48 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 09:16:48 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 09:16:49 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 09:16:49 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 09:16:49 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 09:16:55 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 09:16:56 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 09:17:01 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 09:17:02 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 09:17:04 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 09:46:02 INFO  Utils:112 - [TestNG] Running:
+  D:\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 09:46:12 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 09:46:12 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 09:46:13 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 09:46:13 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 09:46:14 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 09:46:14 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 09:46:14 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 09:46:19 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 09:46:20 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 09:46:22 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 09:46:23 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 09:46:25 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 09:46:27 INFO  TC_005_AddToCartPageTest:41 -  Finished TC_004_SearchProductTest 
+2025-09-03 12:30:18 INFO  Utils:112 - [TestNG] Running:
+  D:\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 12:30:30 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 12:30:30 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 12:30:31 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 12:30:31 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 12:30:34 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 12:30:34 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 12:30:34 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 12:30:42 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 12:30:43 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 12:30:47 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 12:30:48 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 12:30:52 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 12:32:40 INFO  Utils:112 - [TestNG] Running:
+  D:\OpencartV121\OpencartV121\GroupTesting.xml
+
+2025-09-03 12:32:46 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 12:32:46 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 12:32:47 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 12:32:47 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 12:32:48 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 12:32:59 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 12:33:05 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 12:33:07 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 12:33:10 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 12:33:10 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 12:33:14 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
+2025-09-03 13:08:48 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\Personal\eclipse-workspace\EcommerceAutomation\GroupTesting.xml
+
+2025-09-03 13:08:58 INFO  TC001_AccountRegistrationTest:15 - ***** Starting TC001_AccountRegistrationTest  ****
+2025-09-03 13:08:59 INFO  TC001_AccountRegistrationTest:21 - Clicked on MyAccount Link.. 
+2025-09-03 13:08:59 INFO  TC001_AccountRegistrationTest:24 - Clicked on Register Link.. 
+2025-09-03 13:08:59 INFO  TC001_AccountRegistrationTest:28 - Providing customer details...
+2025-09-03 13:09:01 INFO  TC001_AccountRegistrationTest:42 - Validating expected message..
+2025-09-03 13:09:01 INFO  TC001_AccountRegistrationTest:47 - Test passed
+2025-09-03 13:09:01 INFO  TC001_AccountRegistrationTest:56 - ***** Finished TC001_AccountRegistrationTest *****
+2025-09-03 13:09:09 INFO  TC002_LoginTest:16 - ****** Startign TC_002_LoginTest *****
+2025-09-03 13:09:11 INFO  TC002_LoginTest:41 - ****** Finished TC_002_LoginTest *****
+2025-09-03 13:09:17 INFO  TC_004_SearchProductTest:14 -  Starting TC_004_SearchProductTest 
+2025-09-03 13:09:18 INFO  TC_004_SearchProductTest:34 -  Finished TC_004_SearchProductTest 
+2025-09-03 13:09:20 INFO  TC_005_AddToCartPageTest:15 -  Starting TC_005_AddToCartPageTest 
