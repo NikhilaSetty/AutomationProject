@@ -1,2 +1,2 @@
-cd C:\Automation\myworkspaces\seleniumwebdriver\OpencartV121
+cd C:\Users\Personal\eclipse-workspace\EcommerceAutomation
 mvn test
